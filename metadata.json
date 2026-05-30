@@ -1,0 +1,6 @@
+{
+  "name": "Galeri App Pembelajaran",
+  "description": "Galeri dan manajemen aplikasi web pembelajaran (Raport, Soal, Modul, Media Pembelajaran) dengan dukungan sinkronisasi offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

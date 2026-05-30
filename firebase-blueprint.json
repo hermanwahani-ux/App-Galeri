@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "LearningApp": {
+      "title": "LearningApp",
+      "description": "Application metadata and contents for offline or link learning resource",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "type": { "type": "string" },
+        "url": { "type": "string" },
+        "content": { "type": "string" },
+        "icon": { "type": "string" },
+        "color": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "isFavorite": { "type": "boolean" },
+        "fileSize": { "type": "number" }
+      },
+      "required": ["id", "title", "description", "category", "type", "icon", "color", "createdAt", "isFavorite"]
+    }
+  },
+  "firestore": {
+    "apps/{appId}": {
+      "schema": "LearningApp",
+      "description": "The collection of media applications uploaded by the educator"
+    }
+  }
+}
